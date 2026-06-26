@@ -1,0 +1,79 @@
+# Redrob Hackathon — Submission Metadata
+#
+# Copied to repo root as `submission_metadata.yaml`.
+# The fields here match what you submit via the portal.
+
+# ============================================================================
+# Team identity
+# ============================================================================
+team_name: "AI-Ranker-Team"  # Your registered team name / participant ID
+
+primary_contact:
+  name: "Team Member"
+  email: "team@example.com"
+  phone: "+91-XXXXXXXXXX"
+
+team_members:
+  - name: "Team Member"
+    email: "team@example.com"
+    role: "ML Engineer"
+
+# ============================================================================
+# Code and reproducibility
+# ============================================================================
+github_repo: "https://github.com/Hayat-array/Intelligent_Candidate_Discovery"
+# Required. Must be reachable.
+
+sandbox_link: "https://huggingface.co/spaces/Hayat-array/redrob-ranker"
+# Required. A working hosted environment.
+
+reproduce_command: "python rank.py --candidates ./candidates.jsonl --out ./submission.csv"
+# The single command that produces submission.csv from candidates.jsonl.
+
+# ============================================================================
+# Compute environment
+# ============================================================================
+compute:
+  platform: "Local PC"
+  cpu_cores: 8
+  ram_gb: 16
+  python_version: "3.11.4"
+  os: "Windows 11"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: false
+  pre_computation_time_minutes: 0
+
+# ============================================================================
+# AI tools declaration
+# ============================================================================
+ai_tools_used:
+  - "Gemini"
+  - "Cursor"
+
+ai_usage_summary: |
+  Used Gemini for code review, interface refactoring, and CSS optimizations.
+  No candidate data was shared with any LLM.
+
+# ============================================================================
+# Approach summary
+# ============================================================================
+methodology_summary: |
+  Rule-based + statistical hybrid ranker with 6-dimensional scoring:
+  1. AI Skill Match (35%) — Proficiency × endorsement-weighted trust × duration.
+  2. Title & Career Fit (25%) — Historical title alignment with JD requirements.
+  3. Experience Match (15%) — Non-linear years mapping (sweet spot 5–9 yrs).
+  4. Redrob Engagement (12%) — Recruiter response rate, GitHub, and verifications.
+  5. Education & Certs (8%) — CS field of study over college prestige.
+  6. Career Trajectory (5%) — Tenure patterns, company size growth, and momentum.
+  Tie-breaking: ascending candidate_id. Timeline anomaly verification achieves 0% honeypot rate.
+
+# ============================================================================
+# Declarations
+# ============================================================================
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true

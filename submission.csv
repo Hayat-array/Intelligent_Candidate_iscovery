@@ -1,0 +1,101 @@
+candidate_id,rank,score,reasoning
+CAND_0011687,1,0.9154,Senior NLP Engineer with 7.8 yrs; 11 AI core skills; response rate 0.89. GitHub: 76/100.
+CAND_0052682,2,0.9132,NLP Engineer with 6.6 yrs; 8 AI core skills; response rate 0.88. GitHub: 72/100.
+CAND_0088025,3,0.9112,Staff Machine Learning Engineer with 8.6 yrs; 11 AI core skills; response rate 0.83. GitHub: 75/100.
+CAND_0074735,4,0.9104,Applied ML Engineer with 5.5 yrs; 11 AI core skills; response rate 0.77. GitHub: 88/100.
+CAND_0081053,5,0.9079,NLP Engineer with 5.4 yrs; 9 AI core skills; response rate 0.83. GitHub: 78/100.
+CAND_0051615,6,0.9077,Search Engineer with 4.6 yrs; 9 AI core skills; response rate 0.88. GitHub: 95/100.
+CAND_0046064,7,0.9055,Senior NLP Engineer with 8.9 yrs; 9 AI core skills; response rate 0.78. GitHub: 67/100.
+CAND_0005538,8,0.9053,Senior AI Engineer with 5.9 yrs; 9 AI core skills; response rate 0.81. GitHub: 58/100.
+CAND_0050876,9,0.9024,Applied ML Engineer with 6.0 yrs; 11 AI core skills; response rate 0.67. GitHub: 86/100.
+CAND_0002025,10,0.9023,Senior AI Engineer with 5.9 yrs; 15 AI core skills; response rate 0.80. GitHub: 97/100.
+CAND_0079387,11,0.9018,AI Engineer with 6.9 yrs; 10 AI core skills; response rate 0.81. GitHub: 64/100.
+CAND_0077337,12,0.9010,Staff Machine Learning Engineer with 7.0 yrs; 10 AI core skills; response rate 0.95. GitHub: 68/100.
+CAND_0098846,13,0.9010,AI Engineer with 7.6 yrs; 13 AI core skills; response rate 0.62. GitHub: 86/100.
+CAND_0028793,14,0.8996,Search Engineer with 7.2 yrs; 9 AI core skills; response rate 0.57. GitHub: 83/100.
+CAND_0046525,15,0.8994,Senior Machine Learning Engineer with 6.1 yrs; 11 AI core skills; response rate 0.88. GitHub: 37/100.
+CAND_0081852,16,0.8994,Senior Data Scientist with 5.9 yrs; 8 AI core skills; response rate 0.44. GitHub: 88/100.
+CAND_0042506,17,0.8992,Search Engineer with 4.2 yrs; 12 AI core skills; response rate 0.48. GitHub: 64/100.
+CAND_0071974,18,0.8992,Senior AI Engineer with 7.8 yrs; 11 AI core skills; response rate 0.76. GitHub: 83/100.
+CAND_0018499,19,0.8986,Senior Machine Learning Engineer with 7.2 yrs; 11 AI core skills; response rate 0.61. GitHub: 95/100.
+CAND_0012805,20,0.8978,Data Scientist with 4.9 yrs; 10 AI core skills; response rate 0.83.
+CAND_0078002,21,0.8976,Machine Learning Engineer with 6.3 yrs; 11 AI core skills; response rate 0.86. GitHub: 51/100.
+CAND_0010257,22,0.8975,Senior Data Scientist with 6.5 yrs; 8 AI core skills; response rate 0.72. GitHub: 46/100.
+CAND_0006418,23,0.8972,Machine Learning Engineer with 5.7 yrs; 7 AI core skills; response rate 0.92. GitHub: 60/100.
+CAND_0053591,24,0.8971,AI Engineer with 5.3 yrs; 8 AI core skills; response rate 0.81. GitHub: 76/100.
+CAND_0052335,25,0.8970,Applied ML Engineer with 6.4 yrs; 10 AI core skills; response rate 0.79. GitHub: 21/100.
+CAND_0009691,26,0.8964,Applied ML Engineer with 6.2 yrs; 14 AI core skills; response rate 0.64. GitHub: 68/100.
+CAND_0061257,27,0.8964,Staff Machine Learning Engineer with 8.0 yrs; 6 AI core skills; response rate 0.87. GitHub: 45/100.
+CAND_0064326,28,0.8964,Search Engineer with 7.6 yrs; 9 AI core skills; response rate 0.94. GitHub: 61/100.
+CAND_0086022,29,0.8963,Senior Applied Scientist with 5.3 yrs; 14 AI core skills; response rate 0.55. GitHub: 75/100.
+CAND_0016163,30,0.8960,Applied ML Engineer with 6.7 yrs; 13 AI core skills; response rate 0.72. GitHub: 95/100.
+CAND_0050454,31,0.8959,AI Engineer with 6.8 yrs; 12 AI core skills; response rate 0.77.
+CAND_0099806,32,0.8959,AI Engineer with 4.6 yrs; 11 AI core skills; response rate 0.76. GitHub: 87/100.
+CAND_0027691,33,0.8958,NLP Engineer with 6.5 yrs; 11 AI core skills; response rate 0.68. GitHub: 58/100.
+CAND_0096142,34,0.8956,Applied ML Engineer with 5.0 yrs; 10 AI core skills; response rate 0.84. GitHub: 80/100.
+CAND_0065195,35,0.8955,Search Engineer with 5.1 yrs; 7 AI core skills; response rate 0.80. GitHub: 87/100.
+CAND_0037980,36,0.8953,Senior Applied Scientist with 9.0 yrs; 10 AI core skills; response rate 0.63. GitHub: 31/100.
+CAND_0005649,37,0.8950,Senior Data Scientist with 7.4 yrs; 10 AI core skills; response rate 0.57. GitHub: 81/100.
+CAND_0075574,38,0.8948,Machine Learning Engineer with 5.7 yrs; 8 AI core skills; response rate 0.58. GitHub: 38/100.
+CAND_0067866,39,0.8943,Senior Software Engineer (ML) with 6.4 yrs; 7 AI core skills; response rate 0.79. GitHub: 28/100.
+CAND_0015578,40,0.8936,AI Engineer with 5.4 yrs; 12 AI core skills; response rate 0.65. GitHub: 28/100.
+CAND_0030468,41,0.8934,Senior Applied Scientist with 5.4 yrs; 6 AI core skills; response rate 0.78. GitHub: 45/100.
+CAND_0011432,42,0.8931,Senior Data Scientist with 7.6 yrs; 9 AI core skills; response rate 0.67. GitHub: 20/100.
+CAND_0031593,43,0.8926,Search Engineer with 7.8 yrs; 10 AI core skills; response rate 0.58. GitHub: 23/100.
+CAND_0070398,44,0.8926,Machine Learning Engineer with 7.2 yrs; 10 AI core skills; response rate 0.60. GitHub: 63/100.
+CAND_0074225,45,0.8924,Machine Learning Engineer with 4.3 yrs; 8 AI core skills; response rate 0.91. GitHub: 54/100.
+CAND_0079064,46,0.8924,Senior Data Scientist with 5.2 yrs; 9 AI core skills; response rate 0.91. GitHub: 27/100.
+CAND_0058575,47,0.8921,AI Engineer with 5.8 yrs; 12 AI core skills; response rate 0.69. GitHub: 35/100.
+CAND_0076831,48,0.8920,Search Engineer with 4.0 yrs; 11 AI core skills; response rate 0.50. GitHub: 47/100.
+CAND_0010685,49,0.8916,NLP Engineer with 6.7 yrs; 10 AI core skills; response rate 0.83.
+CAND_0024620,50,0.8916,AI Engineer with 5.9 yrs; 8 AI core skills; response rate 0.41. GitHub: 33/100.
+CAND_0081846,51,0.8916,Lead AI Engineer with 6.7 yrs; 6 AI core skills; response rate 0.73. GitHub: 34/100.
+CAND_0037566,52,0.8915,Machine Learning Engineer with 6.9 yrs; 13 AI core skills; response rate 0.50. GitHub: 73/100.
+CAND_0012957,53,0.8911,Search Engineer with 4.9 yrs; 11 AI core skills; response rate 0.67. GitHub: 54/100.
+CAND_0039383,54,0.8910,Applied ML Engineer with 7.1 yrs; 11 AI core skills; response rate 0.61. GitHub: 86/100.
+CAND_0064904,55,0.8910,AI Engineer with 4.9 yrs; 9 AI core skills; response rate 0.78. GitHub: 59/100.
+CAND_0003791,56,0.8908,ML Engineer with 6.6 yrs; 12 AI core skills; response rate 0.66. GitHub: 58/100.
+CAND_0091909,57,0.8907,Machine Learning Engineer with 6.9 yrs; 10 AI core skills; response rate 0.65. GitHub: 50/100.
+CAND_0061339,58,0.8906,Search Engineer with 4.2 yrs; 9 AI core skills; response rate 0.90. GitHub: 86/100.
+CAND_0007412,59,0.8900,Applied ML Engineer with 7.4 yrs; 7 AI core skills; response rate 0.76. GitHub: 36/100.
+CAND_0003599,60,0.8891,Computer Vision Engineer with 6.5 yrs; 7 AI core skills; response rate 0.47. GitHub: 40/100.
+CAND_0001819,61,0.8888,ML Engineer with 4.4 yrs; 12 AI core skills; response rate 0.75. GitHub: 72/100.
+CAND_0084005,62,0.8887,Backend Engineer with 6.1 yrs; 9 AI core skills; response rate 0.53. GitHub: 59/100.
+CAND_0084819,63,0.8886,Search Engineer with 4.5 yrs; 10 AI core skills; response rate 0.74. GitHub: 56/100.
+CAND_0017358,64,0.8885,Senior Data Engineer with 4.9 yrs; 5 AI core skills; response rate 0.72. GitHub: 7/100.
+CAND_0037944,65,0.8885,Senior Data Scientist with 4.9 yrs; 10 AI core skills; response rate 0.42. GitHub: 83/100.
+CAND_0097079,66,0.8882,Computer Vision Engineer with 5.7 yrs; 6 AI core skills; response rate 0.79. GitHub: 63/100.
+CAND_0040887,67,0.8881,Machine Learning Engineer with 4.7 yrs; 10 AI core skills; response rate 0.84. GitHub: 34/100.
+CAND_0062247,68,0.8880,AI Engineer with 7.3 yrs; 11 AI core skills; response rate 0.78. GitHub: 53/100.
+CAND_0082624,69,0.8879,Data Engineer with 7.9 yrs; 8 AI core skills; response rate 0.77. GitHub: 29/100.
+CAND_0068985,70,0.8878,Senior Software Engineer (ML) with 5.2 yrs; 8 AI core skills; response rate 0.88. GitHub: 62/100.
+CAND_0042100,71,0.8877,Machine Learning Engineer with 7.3 yrs; 9 AI core skills; response rate 0.87. GitHub: 43/100.
+CAND_0046353,72,0.8876,ML Engineer with 6.4 yrs; 8 AI core skills; response rate 0.73. GitHub: 77/100.
+CAND_0069905,73,0.8875,Applied ML Engineer with 6.6 yrs; 12 AI core skills; response rate 0.78. GitHub: 45/100.
+CAND_0080766,74,0.8871,Staff Machine Learning Engineer with 8.8 yrs; 12 AI core skills; response rate 0.66. GitHub: 33/100.
+CAND_0051692,75,0.8868,Senior Software Engineer (ML) with 3.4 yrs; 12 AI core skills; response rate 0.80. GitHub: 75/100.
+CAND_0077296,76,0.8867,Computer Vision Engineer with 5.8 yrs; 6 AI core skills; response rate 0.50. GitHub: 77/100.
+CAND_0043304,77,0.8865,Junior ML Engineer with 6.5 yrs; 11 AI core skills; response rate 0.75. GitHub: 68/100.
+CAND_0070333,78,0.8863,AI Research Engineer with 4.7 yrs; 12 AI core skills; response rate 0.48.
+CAND_0083307,79,0.8863,Search Engineer with 7.8 yrs; 10 AI core skills; response rate 0.70. GitHub: 69/100.
+CAND_0013613,80,0.8858,Machine Learning Engineer with 4.7 yrs; 11 AI core skills; response rate 0.73. GitHub: 67/100.
+CAND_0036724,81,0.8858,Software Engineer with 7.1 yrs; 6 AI core skills; response rate 0.39. GitHub: 51/100.
+CAND_0038099,82,0.8851,Junior ML Engineer with 5.4 yrs; 6 AI core skills; response rate 0.81. GitHub: 23/100.
+CAND_0059557,83,0.8849,Computer Vision Engineer with 6.5 yrs; 12 AI core skills; response rate 0.81. GitHub: 42/100.
+CAND_0076163,84,0.8849,NLP Engineer with 6.9 yrs; 11 AI core skills; response rate 0.84. GitHub: 85/100.
+CAND_0020708,85,0.8848,Search Engineer with 4.2 yrs; 12 AI core skills; response rate 0.84. GitHub: 84/100.
+CAND_0072660,86,0.8848,Machine Learning Engineer with 7.1 yrs; 9 AI core skills; response rate 0.53.
+CAND_0009024,87,0.8844,Search Engineer with 5.2 yrs; 11 AI core skills; response rate 0.46. GitHub: 33/100.
+CAND_0057563,88,0.8842,NLP Engineer with 6.8 yrs; 8 AI core skills; response rate 0.83. GitHub: 23/100.
+CAND_0062868,89,0.8838,Backend Engineer with 3.5 yrs; 7 AI core skills; response rate 0.45. GitHub: 72/100.
+CAND_0078042,90,0.8837,Applied ML Engineer with 4.7 yrs; 9 AI core skills; response rate 0.91. GitHub: 84/100.
+CAND_0032515,91,0.8836,Machine Learning Engineer with 5.1 yrs; 10 AI core skills; response rate 0.54. GitHub: 67/100.
+CAND_0066690,92,0.8834,ML Engineer with 4.8 yrs; 10 AI core skills; response rate 0.88. GitHub: 38/100.
+CAND_0068351,93,0.8833,Lead AI Engineer with 6.4 yrs; 8 AI core skills; response rate 0.86.
+CAND_0080051,94,0.8833,Data Scientist with 5.2 yrs; 10 AI core skills; response rate 0.54. GitHub: 34/100.
+CAND_0054123,95,0.8830,Applied ML Engineer with 4.7 yrs; 8 AI core skills; response rate 0.87. GitHub: 72/100.
+CAND_0047721,96,0.8825,Senior Data Scientist with 7.0 yrs; 9 AI core skills; response rate 0.49. GitHub: 90/100.
+CAND_0049896,97,0.8823,Search Engineer with 7.3 yrs; 11 AI core skills; response rate 0.43.
+CAND_0077504,98,0.8823,Data Scientist with 4.6 yrs; 11 AI core skills; response rate 0.65.
+CAND_0015097,99,0.8822,Senior Software Engineer (ML) with 6.0 yrs; 9 AI core skills; response rate 0.69. GitHub: 21/100.
+CAND_0058688,100,0.8822,AI Engineer with 6.7 yrs; 11 AI core skills; response rate 0.74. GitHub: 39/100.

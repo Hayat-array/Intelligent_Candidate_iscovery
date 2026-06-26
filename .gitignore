@@ -1,0 +1,22 @@
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+
+# Large Datasets
+*India_runs_data_and_ai_challenge/
+*.jsonl
+*.jsonl.gz
+candidates.jsonl
+candidates.jsonl.gz
+sample_candidates.json
+
+# Local Submissions & Logs
+test_submission.csv
+*.log
+.system_generated/
+scratch/
